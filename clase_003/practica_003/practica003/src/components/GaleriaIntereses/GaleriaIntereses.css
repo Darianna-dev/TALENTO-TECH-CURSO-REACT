@@ -1,0 +1,23 @@
+.interest-button {
+    background-color: #1a1a1a;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.interest-button:hover {
+    background-color: #e0e0e0;
+    color: #000;
+    outline: 2px solid #1a1a1a;
+}
+
+.interest-button:active {
+    background-color: #ffffff;
+    color: #000;
+}
+
+.interest-button:focus {
+    outline: 2px solid #ffffff;
+}
